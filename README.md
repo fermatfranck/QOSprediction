@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📡 Système Prédictif QoS Voix 2G – Côte d'Ivoire 2026
 
 **Auteur :** KOUASSI MOIYE FRANCK FERMAT  
@@ -102,3 +103,7 @@ python generate_data_and_model.py
 ---
 
 *Projet académique – Intelligence Artificielle & Télécommunications | 2025-2026*
+=======
+# QOSprediction
+>>>>>>> f57ce4b233ab38e37aab237df61426d5b3ae6c93
+"# predictionqos" 
