@@ -1,0 +1,332 @@
+{
+  "metrics": {
+    "TCI": {
+      "R2": 0.6165,
+      "MAE": 1.1749,
+      "RMSE": 1.427
+    },
+    "TCE": {
+      "R2": 0.6668,
+      "MAE": 1.3072,
+      "RMSE": 1.5225
+    }
+  },
+  "feature_importance_tci": {
+    "Pop_Est_2026": 0.0754,
+    "Nb_Sites_2G": 0.0351,
+    "Intentions_2026": 0.0359,
+    "Densite_Sites": 0.6069,
+    "Latitude": 0.1164,
+    "Longitude": 0.1303
+  },
+  "feature_importance_tce": {
+    "Pop_Est_2026": 0.1247,
+    "Nb_Sites_2G": 0.0457,
+    "Intentions_2026": 0.0658,
+    "Densite_Sites": 0.5625,
+    "Latitude": 0.0851,
+    "Longitude": 0.1162
+  },
+  "nb_localites": 90,
+  "nb_records_hist": 540,
+  "statut_distribution": {
+    "Zone critique": 82,
+    "Qualité moyenne": 8
+  },
+  "region_stats": [
+    {
+      "Region": "Abengourou",
+      "Nb_Localites": 7,
+      "Tci_Moyen": 7.21,
+      "Tce_Moyen": 8.71,
+      "Sites_Total": 19,
+      "Pop_Total": 210467
+    },
+    {
+      "Region": "Abidjan",
+      "Nb_Localites": 18,
+      "Tci_Moyen": 8.12,
+      "Tce_Moyen": 9.86,
+      "Sites_Total": 404,
+      "Pop_Total": 6058935
+    },
+    {
+      "Region": "Bouaké",
+      "Nb_Localites": 12,
+      "Tci_Moyen": 7.5,
+      "Tce_Moyen": 9.34,
+      "Sites_Total": 99,
+      "Pop_Total": 1072398
+    },
+    {
+      "Region": "Daloa",
+      "Nb_Localites": 10,
+      "Tci_Moyen": 7.64,
+      "Tce_Moyen": 9.28,
+      "Sites_Total": 39,
+      "Pop_Total": 477165
+    },
+    {
+      "Region": "Divo",
+      "Nb_Localites": 6,
+      "Tci_Moyen": 7.99,
+      "Tce_Moyen": 10.04,
+      "Sites_Total": 13,
+      "Pop_Total": 164590
+    },
+    {
+      "Region": "Gagnoa",
+      "Nb_Localites": 5,
+      "Tci_Moyen": 7.21,
+      "Tce_Moyen": 9.03,
+      "Sites_Total": 15,
+      "Pop_Total": 169530
+    },
+    {
+      "Region": "Korhogo",
+      "Nb_Localites": 8,
+      "Tci_Moyen": 9.19,
+      "Tce_Moyen": 10.48,
+      "Sites_Total": 15,
+      "Pop_Total": 291453
+    },
+    {
+      "Region": "Man",
+      "Nb_Localites": 7,
+      "Tci_Moyen": 6.96,
+      "Tce_Moyen": 8.61,
+      "Sites_Total": 25,
+      "Pop_Total": 240776
+    },
+    {
+      "Region": "San-Pédro",
+      "Nb_Localites": 9,
+      "Tci_Moyen": 6.33,
+      "Tce_Moyen": 8.97,
+      "Sites_Total": 29,
+      "Pop_Total": 251649
+    },
+    {
+      "Region": "Yamoussoukro",
+      "Nb_Localites": 8,
+      "Tci_Moyen": 8.57,
+      "Tce_Moyen": 9.05,
+      "Sites_Total": 28,
+      "Pop_Total": 340140
+    }
+  ],
+  "zones_critiques_top10": [
+    {
+      "Nom_Localite": "M'Bengué",
+      "Region": "Korhogo",
+      "Tci_Pred_2026": 11.67,
+      "Tce_Pred_2026": 10.66,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Lakota",
+      "Region": "Divo",
+      "Tci_Pred_2026": 11.65,
+      "Tce_Pred_2026": 10.79,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "N'Douci",
+      "Region": "Divo",
+      "Tci_Pred_2026": 10.72,
+      "Tce_Pred_2026": 11.58,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Tengrela",
+      "Region": "Korhogo",
+      "Tci_Pred_2026": 10.7,
+      "Tce_Pred_2026": 11.53,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Brobo",
+      "Region": "Bouaké",
+      "Tci_Pred_2026": 10.63,
+      "Tce_Pred_2026": 10.45,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Tiébissou Sud",
+      "Region": "Yamoussoukro",
+      "Tci_Pred_2026": 10.31,
+      "Tce_Pred_2026": 10.64,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Kouadioblékro",
+      "Region": "Yamoussoukro",
+      "Tci_Pred_2026": 10.07,
+      "Tce_Pred_2026": 12.95,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Sassandra",
+      "Region": "San-Pédro",
+      "Tci_Pred_2026": 10.05,
+      "Tce_Pred_2026": 11.94,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Semien",
+      "Region": "Daloa",
+      "Tci_Pred_2026": 9.99,
+      "Tce_Pred_2026": 11.52,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Guitry",
+      "Region": "Divo",
+      "Tci_Pred_2026": 9.91,
+      "Tce_Pred_2026": 11.56,
+      "Statut_QoS": "Zone critique"
+    }
+  ],
+  "sample_predictions": [
+    {
+      "Nom_Localite": "Cocody",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 5.48,
+      "Tce_Pred_2026": 8.94,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Plateau",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 9.07,
+      "Tce_Pred_2026": 11.02,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Yopougon",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 7.49,
+      "Tce_Pred_2026": 7.74,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Abobo",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 7.84,
+      "Tce_Pred_2026": 8.08,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Adjamé",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 8.68,
+      "Tce_Pred_2026": 11.94,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Marcory",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 9.71,
+      "Tce_Pred_2026": 9.96,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Koumassi",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 9.34,
+      "Tce_Pred_2026": 11.27,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Treichville",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 8.22,
+      "Tce_Pred_2026": 10.31,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Attécoubé",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 7.33,
+      "Tce_Pred_2026": 9.6,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Port-Bouët",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 6.94,
+      "Tce_Pred_2026": 8.89,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Songon",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 9.51,
+      "Tce_Pred_2026": 8.92,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Bingerville",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 8.32,
+      "Tce_Pred_2026": 10.03,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Anyama",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 8.22,
+      "Tce_Pred_2026": 11.44,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Alépé",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 7.32,
+      "Tce_Pred_2026": 9.1,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Grand-Bassam",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 7.22,
+      "Tce_Pred_2026": 9.41,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Jacqueville",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 8.37,
+      "Tce_Pred_2026": 9.16,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Azaguié",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 9.84,
+      "Tce_Pred_2026": 11.0,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Dabou",
+      "Region": "Abidjan",
+      "Tci_Pred_2026": 7.25,
+      "Tce_Pred_2026": 10.65,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Bouaké Centre",
+      "Region": "Bouaké",
+      "Tci_Pred_2026": 7.65,
+      "Tce_Pred_2026": 9.93,
+      "Statut_QoS": "Zone critique"
+    },
+    {
+      "Nom_Localite": "Katiola",
+      "Region": "Bouaké",
+      "Tci_Pred_2026": 6.69,
+      "Tce_Pred_2026": 8.11,
+      "Statut_QoS": "Zone critique"
+    }
+  ]
+}
